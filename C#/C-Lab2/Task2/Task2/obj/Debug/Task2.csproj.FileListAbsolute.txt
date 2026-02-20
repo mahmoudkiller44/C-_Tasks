@@ -1,0 +1,7 @@
+D:\ITI\c#\Lab2\Task2\Task2\bin\Debug\Task2.exe.config
+D:\ITI\c#\Lab2\Task2\Task2\bin\Debug\Task2.exe
+D:\ITI\c#\Lab2\Task2\Task2\bin\Debug\Task2.pdb
+D:\ITI\c#\Lab2\Task2\Task2\obj\Debug\Task2.csproj.AssemblyReference.cache
+D:\ITI\c#\Lab2\Task2\Task2\obj\Debug\Task2.csproj.CoreCompileInputs.cache
+D:\ITI\c#\Lab2\Task2\Task2\obj\Debug\Task2.exe
+D:\ITI\c#\Lab2\Task2\Task2\obj\Debug\Task2.pdb
