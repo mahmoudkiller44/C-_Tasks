@@ -1,0 +1,9 @@
+E:\ITI\C#\lab_10_\lab_10_\obj\Debug\lab_10_.csproj.AssemblyReference.cache
+E:\ITI\C#\lab_10_\lab_10_\obj\Debug\lab_10_.Properties.Resources.resources
+E:\ITI\C#\lab_10_\lab_10_\obj\Debug\lab_10_.csproj.GenerateResource.cache
+E:\ITI\C#\lab_10_\lab_10_\obj\Debug\lab_10_.csproj.CoreCompileInputs.cache
+E:\ITI\C#\lab_10_\lab_10_\bin\Debug\lab_10_.exe.config
+E:\ITI\C#\lab_10_\lab_10_\bin\Debug\lab_10_.exe
+E:\ITI\C#\lab_10_\lab_10_\bin\Debug\lab_10_.pdb
+E:\ITI\C#\lab_10_\lab_10_\obj\Debug\lab_10_.exe
+E:\ITI\C#\lab_10_\lab_10_\obj\Debug\lab_10_.pdb
